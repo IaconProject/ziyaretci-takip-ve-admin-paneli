@@ -1,0 +1,6 @@
+{
+  "name": "Ziyaretçi Takip ve Admin Paneli",
+  "description": "Ziyaretçilerin IP adresi, şehir, ISP/telekom ve cihaz/telefon marka-model bilgilerini kaydeden ve yöneten profesyonel bir admin paneli uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
